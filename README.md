@@ -62,3 +62,4 @@ Set the channel layout and save a template before you mix anything. New users te
 Cinematic Rooms is a product of Liquid Sonics. Features, presets, and channel layout support can change between versions and editions, so check the vendor documentation for what your license covers on Windows.
 
 <!-- m:636dc4a8ca -->
+
